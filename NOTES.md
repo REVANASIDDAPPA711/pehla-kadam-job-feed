@@ -1,0 +1,8 @@
+- The experience parser selected the largest number in ranges, hiding eligible 0-2 and 1-3 year roles.
+- City aliases and duplicate keys were case-sensitive and did not normalize whitespace.
+- Duplicate identity is based on company, title and city, so URL tracking parameters cannot create extra copies.
+- Updated min_years to use the lowest numeric bound and made fresher checks handle missing fields safely.
+- Normalized city aliases case-insensitively and deduplicated case-insensitive company/title/city.
+- Added search(jobs, city=None, role_contains=None, fresher_only=True), newest-first.
+- Added a dependency-free HTTP GET /jobs endpoint in server.py; run with python server.py.
+- Kept the supplied tests and fictional dataset unchanged; did not add a frontend or deployment.
